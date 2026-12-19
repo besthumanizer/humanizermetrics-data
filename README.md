@@ -4,6 +4,8 @@ Ryter Pro ranked first at **85.93/100** across 30 English drafts. Clever AI Huma
 
 [December 2026 report](https://humanizermetrics.com/reports/2026-12/) · [Scoring method](https://humanizermetrics.com/methodology/) · [36 matched examples](results-2026-12.csv) · [Source drafts](samples.jsonl)
 
+The [HumanizerMetrics dataset on Hugging Face](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark) covers all 180 scheduled trials across six tools. Compare [verdict counts and average scores by detector](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors) or match the [individual trial records](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials) by `sample_id`. The three detectors disagreed on 56 of 179 completed rewrites (31.3%).
+
 ## December 2026 results
 
 | Tool | Returned | AI Detection | Meaning | Facts | Readability | Consistency | Overall |
