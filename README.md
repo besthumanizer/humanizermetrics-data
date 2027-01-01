@@ -1,12 +1,37 @@
 # HumanizerMetrics · AI humanizer benchmark
 
-Ryter Pro ranked first at **85.93/100** across 30 English drafts. Clever AI Humanizer received **100/100** for meaning. UnAIMyText retained the most checked facts, **88 of 90**.
+## January 2027 results
 
-[December 2026 report](https://humanizermetrics.com/reports/2026-12/) · [Scoring method](https://humanizermetrics.com/methodology/) · [36 matched examples](results-2026-12.csv) · [Source drafts](samples.jsonl)
+Ryter Pro ranked first overall at **84.93/100**. Clever AI Humanizer scored **100/100** for meaning. UnAIMyText retained **86 of 90** checked details. GPTZero, Originality.ai and Pangram disagreed on **70 of 180 rewrites (38.9%)**. All three classified 33 rewrites as human.
 
-The [HumanizerMetrics dataset on Hugging Face](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark) covers all 180 scheduled trials across six tools. Compare [verdict counts and average scores by detector](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors) or match the [individual trial records](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials) by `sample_id`. The three detectors disagreed on 56 of 179 completed rewrites (31.3%).
+[January report](https://humanizermetrics.com/reports/2027-01/) · [36 matched examples](results-2027-01.csv) · [Source drafts](samples.jsonl) · [Scoring method](https://humanizermetrics.com/methodology/)
 
-## December 2026 results
+| Tool | Returned | AI Detection | Meaning | Facts | Readability | Consistency | Overall |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ryter Pro | 30/30 | 85.19 | 94.17 | 77.78 | 72.50 | 91.61 | 84.93 |
+| Clever AI Humanizer | 30/30 | 66.49 | 100.00 | 93.33 | 74.17 | 91.30 | 79.23 |
+| SuperHumanizer | 30/30 | 51.96 | 99.17 | 93.33 | 73.33 | 88.25 | 71.56 |
+| HumanizeAI.pro | 30/30 | 23.74 | 95.83 | 93.33 | 72.50 | 94.01 | 56.99 |
+| UnAIMyText | 30/30 | 23.39 | 93.33 | 95.56 | 65.83 | 87.10 | 55.63 |
+| AIHumanize.io | 30/30 | 10.31 | 80.00 | 88.89 | 48.33 | 95.56 | 44.10 |
+
+The [Hugging Face dataset](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark) includes all 180 [trial records](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials) and [detector summaries](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors) based on 540 readings. Match drafts by `sample_id`. Each monthly CSV in this repository pairs the first draft from each of six genres across all six tools. Rankings use all 30 drafts per tool.
+
+## How to read the scores
+
+The scores describe one final text per draft. Generation counts varied by tool and detector feedback influenced some selections, so the scores may overstate single-request performance. See [trial coverage and selection](https://humanizermetrics.com/reports/2027-01/#coverage).
+
+AI Detection is the mean of GPTZero Human, Originality Likely Original and Pangram human coverage, all on a 0–100 scale. Higher scores indicate more human-like readings. They cannot establish authorship. Overall weights are 50% detection, 20% meaning, 15% facts, 10% readability and 5% consistency.
+
+Claude Haiku 4.5 rates meaning by asking whether readers would reach the same conclusion or take the same action. Ratings of 1 through 5 earn 0, 25, 50, 75 and 100 points. A name, number or date affects meaning only when it changes the takeaway. Fact retention checks three specific details per draft. [Meaning rubric](https://humanizermetrics.com/tests/meaning-preservation/#criteria)
+
+To reproduce a monthly table, download the [January JSON](https://humanizermetrics.com/downloads/2027-01/benchmark.json) or [December JSON](https://humanizermetrics.com/downloads/2026-12/benchmark.json) and the [scoring script](https://humanizermetrics.com/downloads/score-v1.mjs). Run `node score-v1.mjs benchmark.json` with Node.js 22 or later.
+
+## December 2026 archive
+
+[December report](https://humanizermetrics.com/reports/2026-12/) · [36 matched examples](results-2026-12.csv) · [Leaderboard](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/leaderboard_2026_12) · [Detector results](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors_2026_12) · [Trials](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials_2026_12)
+
+The detectors disagreed on 56 of 179 completed rewrites (31.3%). One SuperHumanizer submission returned no text and earned zero for that draft. Pangram changed from 4.1 in December to 4.2 in January, so differences between months may reflect changes in the detector.
 
 | Tool | Returned | AI Detection | Meaning | Facts | Readability | Consistency | Overall |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,15 +42,7 @@ The [HumanizerMetrics dataset on Hugging Face](https://huggingface.co/datasets/b
 | UnAIMyText | 30/30 | 1.80 | 93.33 | 97.78 | 67.50 | 99.48 | 45.96 |
 | AIHumanize.io | 30/30 | 6.11 | 77.50 | 83.33 | 52.50 | 96.00 | 41.11 |
 
-The Humanizer Bench team operates [HumanizerMetrics](https://humanizermetrics.com/disclosure/). Each tool contributes one result per draft. Generation counts varied by tool, so scores describe the final texts and may overstate performance on a single request. All six tools use the same inputs and scoring formula.
-
-AI Detection is the mean of GPTZero Human, Originality Likely Original and Pangram human coverage, all on a 0–100 scale. Higher scores indicate more human-like readings. They cannot establish authorship. Overall weights are 50% detection, 20% meaning, 15% facts, 10% readability and 5% consistency. One SuperHumanizer submission returned no text and earned zero for that draft.
-
-Claude Haiku 4.5 rates meaning by asking whether readers would reach the same conclusion or take the same action. Ratings of 1 through 5 earn 0, 25, 50, 75 and 100 points. A name, number or date affects meaning only when it changes the takeaway. Fact retention checks three specific details per draft. [Meaning rubric](https://humanizermetrics.com/tests/meaning-preservation/#criteria)
-
-The [CSV](results-2026-12.csv) includes the first draft in each of six genres for all six tools. The table above uses all 30 drafts per tool. Follow the evidence links to compare the source, final rewrite and detector screenshots.
-
-To reproduce the table with Node.js 22 or later, download the [release JSON](https://humanizermetrics.com/downloads/2026-12/benchmark.json) and [scoring script](https://humanizermetrics.com/downloads/score-v1.mjs) into the same directory and run `node score-v1.mjs benchmark.json`.
+The Humanizer Bench team operates [HumanizerMetrics](https://humanizermetrics.com/disclosure/).
 
 ## Pilot Corpus v1
 
@@ -55,4 +72,4 @@ Run the local verification with Node.js 22 or later.
 node generate.mjs --check
 ```
 
-Generation uses `OPENROUTER_API_KEY` supplied at runtime. The published records freeze the observed model responses. Model regeneration can produce different text.
+Generation requires an OpenRouter key at runtime. The published records freeze the observed model responses. Model regeneration can produce different text.

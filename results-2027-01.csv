@@ -1,0 +1,37 @@
+sample,genre,tool,mode,gptzero_human,originality_likely_original,pangram_human,ai_detection,meaning_1_to_5,preserved_of_3,readability_of_5,evidence
+hm-pilot-01,academic-essay,ryter-pro,General · Advanced PRO,100,94,100,98,5,3,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-01/whole/
+hm-pilot-01,academic-essay,cleverhumanizer,Normal,84,14,100,66,5,3,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-01/whole/
+hm-pilot-01,academic-essay,superhumanizer,Super Lite · Default purpose,100,84,100,94.6667,5,3,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-01/whole/
+hm-pilot-01,academic-essay,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,16,33,16.3333,5,3,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-01/whole/
+hm-pilot-01,academic-essay,unaimytext,Standard · English (US) · Casual · v26.12.26,89,93,100,94,5,3,4,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-01/whole/
+hm-pilot-01,academic-essay,aihumanize-io,Basic · Balance · General,74,14,0,29.3333,5,3,4,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-01/whole/
+hm-pilot-06,application-essay,ryter-pro,General · Advanced PRO,89,93,100,94,5,1,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-06/whole/
+hm-pilot-06,application-essay,cleverhumanizer,Normal,0,16,100,38.6667,5,3,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-06/whole/
+hm-pilot-06,application-essay,superhumanizer,Super Lite · Default purpose,100,93,100,97.6667,5,3,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-06/whole/
+hm-pilot-06,application-essay,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,14,65,26.3333,5,1,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-06/whole/
+hm-pilot-06,application-essay,unaimytext,Standard · English (US) · Casual · v26.12.26,0,14,100,38,5,3,4,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-06/whole/
+hm-pilot-06,application-essay,aihumanize-io,Basic · Balance · General,0,12,0,4,4,3,3,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-06/whole/
+hm-pilot-11,blog-post,ryter-pro,General · Advanced PRO,99.99737105402694,95,100,98.3325,5,1,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-11/whole/
+hm-pilot-11,blog-post,cleverhumanizer,Normal,99.97964593304768,94,100,97.9932,5,3,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-11/whole/
+hm-pilot-11,blog-post,superhumanizer,Super Lite · Default purpose,0,93,100,64.3333,5,3,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-11/whole/
+hm-pilot-11,blog-post,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,16,0,5.3333,5,2,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-11/whole/
+hm-pilot-11,blog-post,unaimytext,Standard · English (US) · Casual · v26.12.26,40.155352474749634,12,0,17.3851,5,3,3,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-11/whole/
+hm-pilot-11,blog-post,aihumanize-io,Basic · Balance · General,0,13,0,4.3333,4,3,3,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-11/whole/
+hm-pilot-16,discussion-board,ryter-pro,General · Advanced PRO,0,92,100,64,5,2,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-16/whole/
+hm-pilot-16,discussion-board,cleverhumanizer,Normal,99.84862172446047,18,100,72.6162,5,3,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-16/whole/
+hm-pilot-16,discussion-board,superhumanizer,Super Lite · Default purpose,0,93,100,64.3333,5,2,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-16/whole/
+hm-pilot-16,discussion-board,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,15,0,5,5,3,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-16/whole/
+hm-pilot-16,discussion-board,unaimytext,Standard · English (US) · Casual · v26.12.26,0,11,0,3.6667,5,2,4,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-16/whole/
+hm-pilot-16,discussion-board,aihumanize-io,Basic · Balance · General,0,6,0,2,4,3,2,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-16/whole/
+hm-pilot-21,marketing-copy,ryter-pro,General · Advanced PRO,99.9788352907681,94,100,97.9929,5,3,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-21/whole/
+hm-pilot-21,marketing-copy,cleverhumanizer,Normal,99.85888542633575,96,100,98.6196,5,3,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-21/whole/
+hm-pilot-21,marketing-copy,superhumanizer,Super Lite · Default purpose,0,12,100,37.3333,5,3,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-21/whole/
+hm-pilot-21,marketing-copy,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,5,0,1.6667,5,3,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-21/whole/
+hm-pilot-21,marketing-copy,unaimytext,Standard · English (US) · Casual · v26.12.26,0,58,0,19.3333,5,3,4,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-21/whole/
+hm-pilot-21,marketing-copy,aihumanize-io,Basic · Balance · General,0,6,0,2,4,3,3,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-21/whole/
+hm-pilot-26,news-article,ryter-pro,General · Advanced PRO,0,93,100,64.3333,4,3,4,https://humanizermetrics.com/evidence/2027-01/ryter-pro/hm-pilot-26/whole/
+hm-pilot-26,news-article,cleverhumanizer,Normal,0,94,0,31.3333,5,2,4,https://humanizermetrics.com/evidence/2027-01/cleverhumanizer/hm-pilot-26/whole/
+hm-pilot-26,news-article,superhumanizer,Super Lite · Default purpose,0,39,44,27.6667,5,3,4,https://humanizermetrics.com/evidence/2027-01/superhumanizer/hm-pilot-26/whole/
+hm-pilot-26,news-article,humanizeai-pro,Balanced · 100/200 · Default writing level · Standard tone,0,92,100,64,4,3,4,https://humanizermetrics.com/evidence/2027-01/humanizeai-pro/hm-pilot-26/whole/
+hm-pilot-26,news-article,unaimytext,Standard · English (US) · Casual · v26.12.26,0,13,0,4.3333,4,3,4,https://humanizermetrics.com/evidence/2027-01/unaimytext/hm-pilot-26/whole/
+hm-pilot-26,news-article,aihumanize-io,Basic · Balance · General,0,12,0,4,4,3,2,https://humanizermetrics.com/evidence/2027-01/aihumanize-io/hm-pilot-26/whole/
