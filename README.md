@@ -2,26 +2,26 @@
 
 ## January 2027 results
 
-Ryter Pro ranked first overall at **84.93/100**. Clever AI Humanizer scored **100/100** for meaning. UnAIMyText retained **86 of 90** checked details. GPTZero, Originality.ai and Pangram disagreed on **70 of 180 rewrites (38.9%)**. All three classified 33 rewrites as human.
+Ryter Pro ranked first overall at **84.46/100**. Clever AI Humanizer scored **100/100** for meaning. UnAIMyText retained **86 of 90** checked details. GPTZero, Originality.ai, Pangram and ZeroGPT disagreed on **84 of 180 rewrites (46.7%)**. All four classified 27 rewrites as human.
 
 [January report](https://humanizermetrics.com/reports/2027-01/) · [36 matched examples](results-2027-01.csv) · [Source drafts](samples.jsonl) · [Scoring method](https://humanizermetrics.com/methodology/)
 
 | Tool | Returned | AI Detection | Meaning | Facts | Readability | Consistency | Overall |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Ryter Pro | 30/30 | 85.19 | 94.17 | 77.78 | 72.50 | 91.61 | 84.93 |
-| Clever AI Humanizer | 30/30 | 66.49 | 100.00 | 93.33 | 74.17 | 91.30 | 79.23 |
-| SuperHumanizer | 30/30 | 51.96 | 99.17 | 93.33 | 73.33 | 88.25 | 71.56 |
-| HumanizeAI.pro | 30/30 | 23.74 | 95.83 | 93.33 | 72.50 | 94.01 | 56.99 |
-| UnAIMyText | 30/30 | 23.39 | 93.33 | 95.56 | 65.83 | 87.10 | 55.63 |
-| AIHumanize.io | 30/30 | 10.31 | 80.00 | 88.89 | 48.33 | 95.56 | 44.10 |
+| Ryter Pro | 30/30 | 84.35 | 94.17 | 77.78 | 72.50 | 90.69 | 84.46 |
+| Clever AI Humanizer | 30/30 | 69.86 | 100.00 | 93.33 | 74.17 | 93.23 | 81.01 |
+| SuperHumanizer | 30/30 | 52.45 | 99.17 | 93.33 | 73.33 | 87.94 | 71.79 |
+| UnAIMyText | 30/30 | 26.26 | 93.33 | 95.56 | 65.83 | 87.87 | 57.11 |
+| HumanizeAI.pro | 30/30 | 22.64 | 95.83 | 93.33 | 72.50 | 93.44 | 56.41 |
+| AIHumanize.io | 30/30 | 11.60 | 80.00 | 88.89 | 48.33 | 93.47 | 44.64 |
 
-The [Hugging Face dataset](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark) includes all 180 [trial records](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials) and [detector summaries](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors) based on 540 readings. Match drafts by `sample_id`. Each monthly CSV in this repository pairs the first draft from each of six genres across all six tools. Rankings use all 30 drafts per tool.
+The [Hugging Face dataset](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark) includes all 180 [trial records](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/trials) and [detector summaries](https://huggingface.co/datasets/besthumanizer/ai-humanizer-benchmark/viewer/detectors) based on 720 readings. Each January row links to the corresponding ZeroGPT screenshot on HumanizerMetrics. Match drafts by `sample_id`. Each monthly CSV in this repository pairs the first draft from each of six genres across all six tools. Rankings use all 30 drafts per tool.
 
 ## How to read the scores
 
 The scores describe one final text per draft. Generation counts varied by tool and detector feedback influenced some selections, so the scores may overstate single-request performance. See [trial coverage and selection](https://humanizermetrics.com/reports/2027-01/#coverage).
 
-AI Detection is the mean of GPTZero Human, Originality Likely Original and Pangram human coverage, all on a 0–100 scale. Higher scores indicate more human-like readings. They cannot establish authorship. Overall weights are 50% detection, 20% meaning, 15% facts, 10% readability and 5% consistency.
+January AI Detection is 0.28 × GPTZero Human + 0.28 × Originality.ai Likely Original + 0.28 × Pangram human coverage + 0.16 × ZeroGPT human score. The ZeroGPT human score equals 100 minus its AI percentage. December used equal weights for the first three detectors. Only ZeroGPT’s unqualified “Your Text is Human written” verdict counts as human. Numeric scores use the full percentage regardless of the verdict. Higher scores indicate more human-like readings. They cannot establish authorship. Overall weights are 50% detection, 20% meaning, 15% facts, 10% readability and 5% consistency.
 
 Claude Haiku 4.5 rates meaning by asking whether readers would reach the same conclusion or take the same action. Ratings of 1 through 5 earn 0, 25, 50, 75 and 100 points. A name, number or date affects meaning only when it changes the takeaway. Fact retention checks three specific details per draft. [Meaning rubric](https://humanizermetrics.com/tests/meaning-preservation/#criteria)
 
